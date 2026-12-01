@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>STH Lash Co. | Interface States</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<main class="container section">
+
+    <a href="../index.html">← Return to Website</a>
+
+    <p class="eyebrow">MILESTONE 3</p>
+
+    <h1>Interface States</h1>
+
+    <p>
+        These are static demonstrations of planned application
+        states. Expand an example to inspect it.
+        All example customer information is fictional.
+    </p>
+
+    <!-- EMPTY STATE -->
+
+    <details class="panel state-example">
+
+        <summary>01 — Empty State</summary>
+
+        <div class="empty">
+            <strong>No appointment requests yet.</strong>
+            <p>Saved appointments will appear here.</p>
+        </div>
+
+        <div class="empty">
+            <strong>No reviews yet.</strong>
+            <p>Customer reviews will appear here.</p>
+        </div>
+
+    </details>
+
+    <!-- BOOKING ERROR -->
+
+    <details class="panel state-example">
+
+        <summary>02 — Booking Error</summary>
+
+        <div class="field">
+
+            <label for="demo-email">Email Address</label>
+
+            <input id="demo-email"
+                   value="example"
+                   aria-invalid="true"
+                   aria-describedby="demo-email-error">
+
+            <p class="field-error" id="demo-email-error">
+                Enter a valid email address.
+            </p>
+
+        </div>
+
+        <div class="field">
+
+            <label for="demo-date">Preferred Date</label>
+
+            <input type="date"
+                   id="demo-date"
+                   value="2020-01-01"
+                   aria-invalid="true"
+                   aria-describedby="demo-date-error">
+
+            <p class="field-error" id="demo-date-error">
+                Please select today or a future date.
+            </p>
+
+        </div>
+
+        <p class="feedback error">
+            Correct the highlighted fields.
+            Your entered values have been kept.
+        </p>
+
+    </details>
+
+    <!-- BOOKING SUCCESS -->
+
+    <details class="panel state-example">
+
+        <summary>03 — Booking Success</summary>
+
+        <dialog open aria-labelledby="demo-dialog-title">
+
+            <h2 id="demo-dialog-title">Request Saved</h2>
+
+            <dl>
+                <dt>Customer</dt>
+                <dd>Example Client</dd>
+
+                <dt>Service</dt>
+                <dd>Lash Refill</dd>
+
+                <dt>Date</dt>
+                <dd>December 10, 2026</dd>
+
+                <dt>Time</dt>
+                <dd>2:00 PM</dd>
+            </dl>
+
+            <p class="feedback success">
+                Saved on this device only.
+                This is not a confirmed appointment.
+            </p>
+
+            <button class="button"
+                    type="button"
+                    onclick="this.closest('details').open=false">
+                Close Example
+            </button>
+
+        </dialog>
+
+    </details>
+
+    <!-- SAVED REQUESTS -->
+
+    <details class="panel state-example">
+
+        <summary>04 — Saved Appointment</summary>
+
+        <article class="record">
+
+            <h3>Example Client</h3>
+
+            <p>Lash Refill — $75 CAD</p>
+
+            <p>December 10, 2026 — 2:00 PM</p>
+
+        </article>
+
+    </details>
+
+    <!-- CLEAR CONFIRMATION -->
+
+    <details class="panel state-example">
+
+        <summary>05 — Clear Confirmation</summary>
+
+        <dialog open aria-labelledby="demo-clear-title">
+
+            <h2 id="demo-clear-title">Clear Saved Requests?</h2>
+
+            <p>
+                This removes saved appointments only.
+                Customer reviews will remain unchanged.
+            </p>
+
+            <div class="actions">
+
+                <button class="button outline"
+                        type="button"
+                        onclick="this.closest('details').open=false">
+                    Cancel Example
+                </button>
+
+                <button class="button"
+                        type="button"
+                        onclick="this.closest('details').open=false">
+                    Close Example
+                </button>
+
+            </div>
+
+        </dialog>
+
+    </details>
+
+    <details class="panel state-example">
+
+        <summary>06 — Clear Success</summary>
+
+        <p class="feedback success">
+            Saved appointment requests cleared.
+        </p>
+
+        <div class="empty">
+            <strong>No appointment requests yet.</strong>
+        </div>
+
+    </details>
+
+    <!-- CONTACT STATES -->
+
+    <details class="panel state-example">
+
+        <summary>07 — Contact Error</summary>
+
+        <label for="demo-message">Message</label>
+
+        <textarea id="demo-message"
+                  aria-invalid="true"
+                  aria-describedby="demo-message-error"></textarea>
+
+        <p class="field-error" id="demo-message-error">
+            Please enter your message.
+        </p>
+
+        <p class="feedback error">
+            Complete all required fields.
+        </p>
+
+    </details>
+
+    <details class="panel state-example">
+
+        <summary>08 — Contact Acknowledgement</summary>
+
+        <p class="feedback success">
+            Thank you. This prototype did not send
+            your message to the studio.
+        </p>
+
+    </details>
+
+    <!-- REVIEW STATES -->
+
+    <details class="panel state-example">
+
+        <summary>09 — Review Error</summary>
+
+        <p class="field-error">
+            Select a rating between 1 and 5 stars.
+        </p>
+
+        <p class="field-error">
+            Please enter your review.
+        </p>
+
+        <p class="feedback error">
+            Correct the missing information.
+        </p>
+
+    </details>
+
+    <details class="panel state-example">
+
+        <summary>10 — Review Success</summary>
+
+        <p class="feedback success">
+            Thank you for sharing your experience.
+            Your review was saved on this device only.
+        </p>
+
+        <article class="record">
+
+            <h3>Example Reviewer — Fictional</h3>
+
+            <p aria-label="5 out of 5 stars">★★★★★</p>
+
+            <p>Example review for interface testing only.</p>
+
+        </article>
+
+    </details>
+
+    <!-- STORAGE ERROR -->
+
+    <details class="panel state-example">
+
+        <summary>11 — Storage Failure</summary>
+
+        <p class="feedback error">
+            Unable to save your information.
+            Your entered values have been kept.
+            Please try again.
+        </p>
+
+    </details>
+
+    <p class="muted">
+        No API loading state is required because
+        no external API is currently planned.
+    </p>
+
+</main>
+
+</body>
+</html>

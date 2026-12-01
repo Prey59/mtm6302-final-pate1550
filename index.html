@@ -1,0 +1,675 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore lash services and request appointments at STH Lash Co.">
+    <title>STH Lash Co. | Lash Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-wrap">
+
+            <a class="brand" href="#home">
+                STH<span> LASH CO.</span>
+                <small>LASH STUDIO</small>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#booking">Book</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#booking" class="button header-cta">Book Now</a>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+
+                <div>
+                    <p class="eyebrow">YOUR LASH EXPERIENCE</p>
+
+                    <h1>Lashes designed <em>around you.</em></h1>
+
+                    <p class="hero-copy">
+                        Discover your perfect lash style.
+                        Explore our services and plan your next
+                        appointment with STH Lash Co.
+                    </p>
+
+                    <div class="actions">
+                        <a href="#booking" class="button">
+                            Request an Appointment ↗
+                        </a>
+
+                        <a href="#services" class="text-link">
+                            Explore Services ↓
+                        </a>
+                    </div>
+
+                    <p class="prototype-note">
+                        Interface prototype — form submission and storage
+                        are planned features.
+                    </p>
+                </div>
+
+                <div class="hero-art">
+                    <img src="assets/lash-art.svg"
+                         alt=""
+                         width="560"
+                         height="560">
+                    <span>STH / 01</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- F1: SERVICES AND PRICING -->
+        <section id="services" class="section container">
+
+            <p class="eyebrow">01 / THE SERVICE MENU</p>
+
+            <div class="section-heading">
+                <h2>Find your lash style.</h2>
+                <p>Explore our services, prices and appointment durations.</p>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service">
+                    <span class="service-index">01</span>
+                    <h3>Full Customized Lash Set</h3>
+                    <p>A full set of customized lashes.</p>
+
+                    <div class="service-meta">
+                        <strong>$130 <small>CAD</small></strong>
+                        <span>2 hours</span>
+                    </div>
+
+                    <button type="button"
+                            class="button outline choose-service"
+                            data-service="full-set">
+                        Choose Service ↗
+                    </button>
+                </article>
+
+                <article class="service">
+                    <span class="service-index">02</span>
+                    <h3>Lash Refill</h3>
+                    <p>A refill for an existing lash set.</p>
+
+                    <div class="service-meta">
+                        <strong>$75 <small>CAD</small></strong>
+                        <span>2 hours</span>
+                    </div>
+
+                    <button type="button"
+                            class="button outline choose-service"
+                            data-service="refill">
+                        Choose Service ↗
+                    </button>
+                </article>
+
+                <article class="service">
+                    <span class="service-index">03</span>
+                    <h3>Foreign Refill</h3>
+                    <p>A refill for a lash set from another studio.</p>
+
+                    <div class="service-meta">
+                        <strong>$90 <small>CAD</small></strong>
+                        <span>2 hours</span>
+                    </div>
+
+                    <button type="button"
+                            class="button outline choose-service"
+                            data-service="foreign-refill">
+                        Choose Service ↗
+                    </button>
+                </article>
+
+                <article class="service">
+                    <span class="service-index">04</span>
+                    <h3>Korean Lash Lift</h3>
+                    <p>A lash lift for your natural lashes.</p>
+
+                    <div class="service-meta">
+                        <strong>$80 <small>CAD</small></strong>
+                        <span>1 hour 30 minutes</span>
+                    </div>
+
+                    <button type="button"
+                            class="button outline choose-service"
+                            data-service="lift">
+                        Choose Service ↗
+                    </button>
+                </article>
+
+                <article class="service">
+                    <span class="service-index">05</span>
+                    <h3>Korean Lash Lift + Tint</h3>
+                    <p>A lash lift paired with tint.</p>
+
+                    <div class="service-meta">
+                        <strong>$90 <small>CAD</small></strong>
+                        <span>1 hour 30 minutes</span>
+                    </div>
+
+                    <button type="button"
+                            class="button outline choose-service"
+                            data-service="lift-tint">
+                        Choose Service ↗
+                    </button>
+                </article>
+
+                <article class="service">
+                    <span class="service-index">06</span>
+                    <h3>Lash Removal</h3>
+                    <p>Removal of existing lash extensions.</p>
+
+                    <div class="service-meta">
+                        <strong>$20 <small>CAD</small></strong>
+                        <span>30 minutes</span>
+                    </div>
+
+                    <button type="button"
+                            class="button outline choose-service"
+                            data-service="removal">
+                        Choose Service ↗
+                    </button>
+                </article>
+
+                <article class="service unavailable">
+                    <span class="service-index">07</span>
+                    <h3>Mini Lash Refill</h3>
+                    <p>Price and duration awaiting confirmation.</p>
+
+                    <div class="service-meta">
+                        <strong>Coming Soon</strong>
+                    </div>
+
+                    <button type="button"
+                            class="button outline"
+                            disabled>
+                        Not Available Yet
+                    </button>
+                </article>
+
+            </div>
+
+            <p class="muted small">
+                Service descriptions are drafts pending client approval.
+            </p>
+
+        </section>
+
+        <!-- F2: APPOINTMENT BOOKING -->
+        <div class="soft-section">
+            <div class="container section">
+
+                <p class="eyebrow">02 / MAKE IT YOURS</p>
+
+                <div class="section-heading">
+                    <h2>Request your appointment.</h2>
+                    <p>
+                        Choose your preferred date and time.
+                        A request is not a confirmed booking.
+                    </p>
+                </div>
+
+                <div class="two-col">
+
+                    <section id="booking"
+                             class="panel"
+                             aria-labelledby="booking-title">
+
+                        <h3 id="booking-title" tabindex="-1">
+                            Appointment Details
+                        </h3>
+
+                        <p class="muted">All fields are required.</p>
+
+                        <form id="booking-form">
+
+                            <div class="field">
+                                <label for="booking-name">Full Name</label>
+                                <input type="text"
+                                       id="booking-name"
+                                       name="booking-name"
+                                       autocomplete="name"
+                                       aria-describedby="booking-name-error"
+                                       required>
+                                <p id="booking-name-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="booking-email">Email Address</label>
+                                <input type="email"
+                                       id="booking-email"
+                                       name="booking-email"
+                                       autocomplete="email"
+                                       aria-describedby="booking-email-error"
+                                       required>
+                                <p id="booking-email-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="booking-service">Lash Service</label>
+
+                                <select id="booking-service"
+                                        name="service"
+                                        aria-describedby="booking-service-error"
+                                        required>
+
+                                    <option value="">Select a service</option>
+                                    <option value="full-set">
+                                        Full Customized Lash Set — $130
+                                    </option>
+                                    <option value="refill">
+                                        Lash Refill — $75
+                                    </option>
+                                    <option value="foreign-refill">
+                                        Foreign Refill — $90
+                                    </option>
+                                    <option value="lift">
+                                        Korean Lash Lift — $80
+                                    </option>
+                                    <option value="lift-tint">
+                                        Korean Lash Lift + Tint — $90
+                                    </option>
+                                    <option value="removal">
+                                        Lash Removal — $20
+                                    </option>
+
+                                </select>
+
+                                <p id="booking-service-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="field">
+                                    <label for="booking-date">
+                                        Preferred Date
+                                    </label>
+                                    <input type="date"
+                                           id="booking-date"
+                                           name="booking-date"
+                                           aria-describedby="booking-date-error"
+                                           required>
+                                    <p id="booking-date-error"
+                                       class="field-error" hidden></p>
+                                </div>
+
+                                <div class="field">
+                                    <label for="booking-time">
+                                        Preferred Time
+                                    </label>
+                                    <input type="time"
+                                           id="booking-time"
+                                           name="booking-time"
+                                           aria-describedby="booking-time-error"
+                                           required>
+                                    <p id="booking-time-error"
+                                       class="field-error" hidden></p>
+                                </div>
+
+                            </div>
+
+                            <button type="submit" class="button">
+                                Submit Request
+                            </button>
+
+                            <p id="booking-feedback"
+                               class="feedback"
+                               role="status" hidden></p>
+
+                        </form>
+                    </section>
+
+                    <!-- SAVED APPOINTMENTS -->
+                    <section class="panel"
+                             id="saved-requests"
+                             aria-labelledby="saved-title">
+
+                        <p class="eyebrow">YOUR REQUESTS</p>
+
+                        <h3 id="saved-title">
+                            Saved Appointments
+                            <span id="request-count" class="count">0</span>
+                        </h3>
+
+                        <div id="request-list">
+                            <div class="empty">
+                                <span aria-hidden="true">◇</span>
+                                <strong>No appointment requests yet.</strong>
+                                <p>Your saved requests will appear here.</p>
+                            </div>
+                        </div>
+
+                        <button type="button"
+                                id="clear-requests"
+                                class="button outline"
+                                disabled>
+                            Clear Saved Requests
+                        </button>
+
+                        <p class="muted small">
+                            Planned storage is on this browser only.
+                            Requests are not sent to the studio.
+                        </p>
+
+                        <p id="clear-feedback"
+                           class="feedback"
+                           role="status" hidden></p>
+
+                    </section>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- F3: CONTACT FORM -->
+        <section id="contact" class="container section">
+
+            <p class="eyebrow">03 / GET IN TOUCH</p>
+
+            <div class="two-col contact-grid">
+
+                <div>
+                    <h2>Have a question?</h2>
+
+                    <p class="muted">
+                        Ask about our lash services or your appointment
+                        preferences using the contact form.
+                    </p>
+
+                    <p class="notice">
+                        Prototype only: this form does not send email.
+                    </p>
+                </div>
+
+                <div class="panel">
+
+                    <h3>Contact STH Lash Co.</h3>
+                    <p class="muted">All fields are required.</p>
+
+                    <form id="contact-form">
+
+                        <div class="form-row">
+
+                            <div class="field">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text"
+                                       id="contact-name"
+                                       name="contact-name"
+                                       autocomplete="name"
+                                       aria-describedby="contact-name-error"
+                                       required>
+                                <p id="contact-name-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email"
+                                       id="contact-email"
+                                       name="contact-email"
+                                       autocomplete="email"
+                                       aria-describedby="contact-email-error"
+                                       required>
+                                <p id="contact-email-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text"
+                                   id="contact-subject"
+                                   name="contact-subject"
+                                   aria-describedby="contact-subject-error"
+                                   required>
+                            <p id="contact-subject-error"
+                               class="field-error" hidden></p>
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message"
+                                      name="contact-message"
+                                      rows="4"
+                                      aria-describedby="contact-message-error"
+                                      required></textarea>
+                            <p id="contact-message-error"
+                               class="field-error" hidden></p>
+                        </div>
+
+                        <button type="submit" class="button">
+                            Submit Inquiry
+                        </button>
+
+                        <p id="contact-feedback"
+                           class="feedback"
+                           role="status" hidden></p>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- F4: CUSTOMER REVIEWS -->
+        <div class="soft-section">
+            <section id="reviews" class="container section">
+
+                <p class="eyebrow">04 / YOUR EXPERIENCE</p>
+
+                <div class="section-heading">
+                    <h2>Client reviews.</h2>
+                    <p>Share your experience with STH Lash Co.</p>
+                </div>
+
+                <div class="two-col">
+
+                    <div class="panel">
+
+                        <h3>
+                            Customer Reviews
+                            <span id="review-count" class="count">0</span>
+                        </h3>
+
+                        <div id="review-list">
+                            <div class="empty">
+                                <span aria-hidden="true">☆</span>
+                                <strong>No reviews yet.</strong>
+                                <p>Customer reviews will appear here.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>Write a Review</h3>
+                        <p class="muted">All fields are required.</p>
+
+                        <form id="review-form">
+
+                            <div class="field">
+                                <label for="review-name">Your Name</label>
+                                <input type="text"
+                                       id="review-name"
+                                       name="review-name"
+                                       autocomplete="name"
+                                       aria-describedby="review-name-error"
+                                       required>
+                                <p id="review-name-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                            <fieldset class="field">
+
+                                <legend>Rating (1–5 stars)</legend>
+
+                                <div class="ratings">
+                                    <label>
+                                        <input type="radio" name="rating"
+                                               value="1" required>
+                                        <span>1 ★</span>
+                                    </label>
+
+                                    <label>
+                                        <input type="radio" name="rating"
+                                               value="2" required>
+                                        <span>2 ★</span>
+                                    </label>
+
+                                    <label>
+                                        <input type="radio" name="rating"
+                                               value="3" required>
+                                        <span>3 ★</span>
+                                    </label>
+
+                                    <label>
+                                        <input type="radio" name="rating"
+                                               value="4" required>
+                                        <span>4 ★</span>
+                                    </label>
+
+                                    <label>
+                                        <input type="radio" name="rating"
+                                               value="5" required>
+                                        <span>5 ★</span>
+                                    </label>
+                                </div>
+
+                                <p id="rating-error"
+                                   class="field-error" hidden></p>
+
+                            </fieldset>
+
+                            <div class="field">
+                                <label for="review-text">Your Review</label>
+
+                                <textarea id="review-text"
+                                          name="review-text"
+                                          rows="4"
+                                          aria-describedby="review-text-error"
+                                          required></textarea>
+
+                                <p id="review-text-error"
+                                   class="field-error" hidden></p>
+                            </div>
+
+                            <button type="submit" class="button">
+                                Submit Review
+                            </button>
+
+                            <p id="review-feedback"
+                               class="feedback"
+                               role="status" hidden></p>
+
+                        </form>
+
+                        <p class="muted small">
+                            Future submitted reviews will be saved
+                            on this browser only.
+                        </p>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+
+            <div>
+                <a class="brand" href="#home">
+                    STH<span> LASH CO.</span>
+                </a>
+
+                <p>Explore. Request. Share.</p>
+            </div>
+
+            <div>
+                <a href="#services">Services</a>
+                <a href="#booking">Book</a>
+                <a href="#contact">Contact</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <p>
+                MTM6302 · Milestone 3<br>
+                Interface Prototype
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- BOOKING SUCCESS STATE -->
+    <dialog id="booking-dialog" aria-labelledby="dialog-title">
+
+        <h2 id="dialog-title">Request Saved</h2>
+
+        <dl id="confirmation-details"></dl>
+
+        <p>
+            Saved on this device only.
+            This is not a confirmed appointment.
+        </p>
+
+        <form method="dialog">
+            <button class="button">Close</button>
+        </form>
+
+    </dialog>
+
+    <!-- CLEAR REQUESTS CONFIRMATION -->
+    <dialog id="clear-dialog" aria-labelledby="clear-title">
+
+        <h2 id="clear-title">Clear Saved Requests?</h2>
+
+        <p>
+            This removes your locally saved appointment requests.
+            Your reviews will remain unchanged.
+        </p>
+
+        <form method="dialog" class="actions">
+
+            <button class="button outline" value="cancel">
+                Cancel
+            </button>
+
+            <button class="button" value="confirm">
+                Clear Requests
+            </button>
+
+        </form>
+
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
