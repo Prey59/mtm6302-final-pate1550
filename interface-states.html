@@ -119,9 +119,8 @@
                 This is not a confirmed appointment.
             </p>
 
-            <button class="button"
-                    type="button"
-                    onclick="this.closest('details').open=false">
+            <button class="button close-example"
+                    type="button">
                 Close Example
             </button>
 
@@ -164,15 +163,13 @@
 
             <div class="actions">
 
-                <button class="button outline"
-                        type="button"
-                        onclick="this.closest('details').open=false">
+                <button class="button outline close-example"
+                        type="button">
                     Cancel Example
                 </button>
 
-                <button class="button"
-                        type="button"
-                        onclick="this.closest('details').open=false">
+                <button class="button close-example"
+                        type="button">
                     Close Example
                 </button>
 
@@ -290,6 +287,17 @@
     </p>
 
 </main>
+
+<script>
+    // Close the expanded interface example buttons.
+    const closeButtons = document.querySelectorAll('.close-example');
+
+    closeButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            button.closest('details').open = false;
+        });
+    });
+</script>
 
 </body>
 </html>
