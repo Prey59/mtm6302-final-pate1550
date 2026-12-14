@@ -630,46 +630,20 @@
 
     <!-- BOOKING SUCCESS STATE -->
     <dialog id="booking-dialog" aria-labelledby="dialog-title">
+    <h2 id="dialog-title">Request Submitted</h2>
+    <p>Your appointment request has been submitted! Thank you for booking with STH Lash Studio.</p>
+    <dl id="confirmation-details"></dl>
+    <p>Saved on this device only. It was not sent to the studio and is not a confirmed appointment.</p>
+    <form method="dialog">
+        <button class="button">Close</button>
+    </form>
+</dialog>
 
-        <h2 id="dialog-title">Request Saved</h2>
-
-        <dl id="confirmation-details"></dl>
-
-        <p>
-            Saved on this device only.
-            This is not a confirmed appointment.
-        </p>
-
-        <form method="dialog">
-            <button class="button">Close</button>
-        </form>
-
-    </dialog>
-
-    <!-- CLEAR REQUESTS CONFIRMATION -->
-    <dialog id="clear-dialog" aria-labelledby="clear-title">
-
-        <h2 id="clear-title">Clear Saved Requests?</h2>
-
-        <p>
-            This removes your locally saved appointment requests.
-            Your reviews will remain unchanged.
-        </p>
-
-        <form method="dialog" class="actions">
-
-            <button class="button outline" value="cancel">
-                Cancel
-            </button>
-
-            <button class="button" value="confirm">
-                Clear Requests
-            </button>
-
-        </form>
-
-    </dialog>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<dialog id="clear-dialog" aria-labelledby="clear-title">
+    <h2 id="clear-title">Clear saved data?</h2>
+    <p id="clear-text"></p>
+    <form method="dialog" class="actions">
+        <button class="button outline" value="cancel">Cancel</button>
+        <button class="button" value="confirm">Clear</button>
+    </form>
+</dialog>
