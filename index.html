@@ -503,7 +503,10 @@
                                 <p>Customer reviews will appear here.</p>
                             </div>
                         </div>
-
+<button type="button" id="clear-reviews" class="button outline" disabled>
+    Clear Saved Reviews
+</button>
+<p id="clear-reviews-feedback" class="feedback" role="status" hidden></p>
                     </div>
 
                     <div class="panel">
@@ -603,30 +606,30 @@
 
     <!-- FOOTER -->
     <footer>
-        <div class="container footer-grid">
+    <div class="container footer-grid">
 
-            <div>
-                <a class="brand" href="#home">
-                    STH<span> LASH CO.</span>
-                </a>
+        <div>
+            <a class="brand" href="#home">
+                STH<span> LASH CO.</span>
+            </a>
 
-                <p>Explore. Request. Share.</p>
-            </div>
-
-            <div>
-                <a href="#services">Services</a>
-                <a href="#booking">Book</a>
-                <a href="#contact">Contact</a>
-                <a href="#reviews">Reviews</a>
-            </div>
-
-            <p>
-                MTM6302 · Milestone 3<br>
-                Interface Prototype
-            </p>
-
+            <p>Explore. Request. Share.</p>
         </div>
-    </footer>
+
+        <div>
+            <a href="#services">Services</a>
+            <a href="#booking">Book</a>
+            <a href="#contact">Contact</a>
+            <a href="#reviews">Reviews</a>
+        </div>
+
+        <p>
+            MTM6302 · Final Project<br>
+            Developed by Patel Prey
+        </p>
+
+    </div>
+</footer>
 
     <!-- BOOKING SUCCESS STATE -->
     <dialog id="booking-dialog" aria-labelledby="dialog-title">
@@ -647,3 +650,6 @@
         <button class="button" value="confirm">Clear</button>
     </form>
 </dialog>
+<script src="script.js"></script>
+</body>
+</html>
